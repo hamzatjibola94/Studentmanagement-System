@@ -1,0 +1,18 @@
+{
+  "students": [
+    {
+      "student_id": "1",
+      "full_name": "XYZ",
+      "age": 12,
+      "email": "XYZ@xyz.com"
+    }
+  ],
+  "courses": [
+    {
+      "course_code": "CS110",
+      "title": "Intro To Computing",
+      "credits": 12
+    }
+  ],
+  "enrollments": []
+}
